@@ -1,4 +1,4 @@
-Dr. Jiazhen Hong is a Postdoctoral Scholar in the CogT Lab within Stanford University's Department of Psychiatry and Behavioral Sciences. His research focuses on multimodal human-machine interfaces, API design, and machine learning for neural and other physiological signals.
+Dr. Jiazhen Hong is a Postdoctoral Scholar in the CogT Lab within Stanford University's Department of Psychiatry and Behavioral Sciences. His research focuses on multimodal human-machine interfaces, API design, and machine learning for neural and physiological signals.
 
 As a Scientific Advisor at EMOTIV, he guides research on EEG foundation models and multimodal learning. He leads the development of the ChatBCI series, a family of real-time brain-computer interfaces that combine EEG decoding with large language models to support communication for people who cannot speak or reliably use their hands.
 
