@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000" height="890" viewBox="0 0 1000 890" role="img" aria-labelledby="title desc">
+  <title id="title">NeuroAI for Human–Machine Interaction</title>
+  <desc id="desc">Jiazhen Hong's research connects neural and physiological data, AI and signal processing, and closed-loop systems. He works on foundation models, multimodal learning, and adaptive interfaces such as the ChatBCI speller.</desc>
+  <defs>
+    <radialGradient id="signals" cx="29%" cy="34%" r="70%">
+      <stop stop-color="#f1fbf9"/><stop offset="1" stop-color="#b8e2dc"/>
+    </radialGradient>
+    <radialGradient id="models" cx="71%" cy="34%" r="70%">
+      <stop stop-color="#f5f8ff"/><stop offset="1" stop-color="#bfd6f7"/>
+    </radialGradient>
+    <radialGradient id="systems" cx="50%" cy="75%" r="68%">
+      <stop stop-color="#fff6f7"/><stop offset="1" stop-color="#f6c9d4"/>
+    </radialGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2b3657"/><stop offset="1" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <circle id="node" r="6" fill="#f4f8ff" stroke="#285b9e" stroke-width="3.5"/>
+    <g id="layer">
+      <use xlink:href="#node" y="-43"/><use xlink:href="#node" y="-14"/>
+      <use xlink:href="#node" y="14"/><use xlink:href="#node" y="43"/>
+    </g>
+    <g id="keys" fill="currentColor">
+      <rect width="9" height="7" rx="1.5"/><rect x="14" width="9" height="7" rx="1.5"/>
+      <rect x="28" width="9" height="7" rx="1.5"/><rect x="42" width="9" height="7" rx="1.5"/>
+    </g>
+    <style>
+      text { font-family: "Avenir Next", Arial, "Liberation Sans", sans-serif; text-anchor: middle; }
+      .label { font-size: 34px; font-weight: 700; letter-spacing: -1px; }
+      .detail { font-size: 27px; font-weight: 500; fill: #354057; }
+      .focus { font-family: Georgia, "Times New Roman", "Liberation Serif", serif; font-size: 56px; font-weight: 700; letter-spacing: -2px; }
+      .subtitle { font-size: 28px; font-weight: 500; letter-spacing: -0.6px; }
+    </style>
+  </defs>
+
+  <!-- Three overlapping research areas -->
+  <g fill="#fff">
+    <circle id="left" cx="300" cy="300" r="286"/>
+    <circle id="right" cx="700" cy="300" r="286"/>
+    <circle id="bottom" cx="500" cy="590" r="286"/>
+  </g>
+  <g fill-opacity=".78">
+    <use xlink:href="#left" fill="url(#signals)"/>
+    <use xlink:href="#right" fill="url(#models)"/>
+    <use xlink:href="#bottom" fill="url(#systems)"/>
+  </g>
+
+  <g stroke-width="2.5" fill="none" stroke-opacity=".71">
+    <use xlink:href="#left" stroke="#288b82"/>
+    <use xlink:href="#right" stroke="#4575b8"/>
+    <use xlink:href="#bottom" stroke="#c74b68"/>
+  </g>
+
+  <!-- Schematic EEG and ECG traces -->
+  <g transform="translate(115 132)" fill="none" stroke="#076f68" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 -25 l6 2 4 -8 5 13 5 -7 5 2 6 -14 4 22 5 -12 5 7 5 -2 5 -9 4 6 4 -16 5 29 5 -10 4 4 6 -18 5 14 4 -4 4 7 6 -6 6 2 5 -11 6 17 5 -6 5 3 5 -12 6 8 5 -3 5 4 5 -2"/>
+    <path d="M0 28 H16 Q22 28 26 22 T36 22 Q39 28 45 28 H52 L59 36 67 -7 74 50 81 28 H93 C103 28 104 12 114 12 S125 28 136 28 H155"/>
+  </g>
+  <g fill="#075f5a">
+    <text class="label" x="192" y="236">Neural and</text>
+    <text class="label" x="192" y="275">Physiological Data</text>
+    <text class="detail" x="192" y="317">EEG and ECG</text>
+    <text class="detail" x="192" y="352">Functional MRI</text>
+  </g>
+
+  <!-- Neural network -->
+  <g transform="translate(808 132)">
+    <g stroke="#3970b0" stroke-width="2" opacity=".72" fill="none">
+      <path d="M-72 -28 -24 -43 M-72 -28 -24 -14 M-72 -28 -24 14 M-72 0 -24 -43 M-72 0 -24 -14 M-72 0 -24 14 M-72 0 -24 43 M-72 28 -24 -14 M-72 28 -24 14 M-72 28 -24 43"/>
+      <path d="M-24 -43 24 -43 M-24 -43 24 -14 M-24 -43 24 14 M-24 -14 24 -43 M-24 -14 24 -14 M-24 -14 24 14 M-24 -14 24 43 M-24 14 24 -43 M-24 14 24 -14 M-24 14 24 14 M-24 14 24 43 M-24 43 24 -14 M-24 43 24 14 M-24 43 24 43"/>
+      <path d="M72 -28 24 -43 M72 -28 24 -14 M72 -28 24 14 M72 0 24 -43 M72 0 24 -14 M72 0 24 14 M72 0 24 43 M72 28 24 -14 M72 28 24 14 M72 28 24 43"/>
+    </g>
+    <use xlink:href="#node" x="-72" y="-28"/><use xlink:href="#node" x="-72"/><use xlink:href="#node" x="-72" y="28"/>
+    <use xlink:href="#layer" x="-24"/><use xlink:href="#layer" x="24"/>
+    <use xlink:href="#node" x="72" y="-28"/><use xlink:href="#node" x="72"/><use xlink:href="#node" x="72" y="28"/>
+  </g>
+  <g fill="#214e8d">
+    <text class="label" x="808" y="236">AI and Signal</text>
+    <text class="label" x="808" y="275">Processing</text>
+    <text class="detail" x="808" y="317">Foundation models</text>
+    <text class="detail" x="808" y="352">Multimodal learning</text>
+  </g>
+
+  <!-- A user wearing an EEG cap and a speller with visual feedback -->
+  <g transform="translate(500 629)" fill="none" stroke="#b41741" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-88 39 V25 C-88 14 -102 10 -102 -10 A30 30 0 0 1 -42 -10 L-34 5 Q-32 8 -37 8 H-42 L-44 21 Q-45 26 -51 26 H-62 V39"/>
+    <path d="M-102 -8 Q-78 -26 -42 -13 M-77 -39 Q-61 -22 -71 2"/>
+    <g fill="#fff5f7">
+      <circle cx="-93" cy="-31" r="5"/><circle cx="-68" cy="-18" r="5"/>
+      <circle cx="-53" cy="-34" r="5"/><circle cx="-71" cy="2" r="5"/>
+    </g>
+    <path d="M-28 -22 Q-3 -45 23 -22 M22 -34 23 -22 11 -22 M23 20 Q-3 43 -22 20 M-22 32 -22 20 -10 20"/>
+    <rect x="35" y="-33" width="73" height="56" rx="5"/>
+    <path d="M72 23 V36 M53 36 H91"/>
+    <g stroke="none" color="#b41741">
+      <use xlink:href="#keys" x="46" y="-21"/><use xlink:href="#keys" x="46" y="-8"/>
+      <use xlink:href="#keys" x="46" y="5"/>
+    </g>
+    <rect x="72" y="-10" width="13" height="11" rx="2" fill="#b41741" stroke="none"/>
+  </g>
+  <text class="label" x="500" y="725" fill="#a01236">Closed-Loop Systems</text>
+  <text class="detail" x="500" y="770">ChatBCI · Adaptive interfaces</text>
+
+  <g fill="#fff">
+    <circle cx="500" cy="393" r="157" fill="url(#core)" stroke="#fff" stroke-width="7"/>
+    <text class="focus" x="500" y="378">NeuroAI</text>
+    <text class="subtitle" x="500" y="425">for Human–Machine</text>
+    <text class="subtitle" x="500" y="460">Interaction</text>
+  </g>
+</svg>

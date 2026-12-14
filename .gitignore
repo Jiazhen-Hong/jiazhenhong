@@ -1,3 +1,10 @@
 # Keep personal documents out of the public site.
 data/*-CV*.pdf
 data/*-Resume*.pdf
+
+# macOS and local Jekyll output
+.DS_Store
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/

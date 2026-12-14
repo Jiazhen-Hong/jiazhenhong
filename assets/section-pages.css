@@ -6,11 +6,14 @@
   --bg: #fafafa;
   --card-bg: #fff;
   --border: #e5e5e5;
+  --top: 58px;
+  --page: 1120px;
+  --gutter: clamp(20px, 5vw, 64px);
 }
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scrollbar-gutter: stable; }
 
 body {
   margin: 0;
@@ -30,9 +33,10 @@ body {
 }
 
 .header-inner {
-  max-width: 900px;
+  max-width: calc(var(--page) + 2 * var(--gutter));
+  height: var(--top);
   margin: 0 auto;
-  padding: 0 20px;
+  padding-inline: var(--gutter);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -53,7 +57,7 @@ nav.tabs { display: flex; }
 
 nav.tabs a {
   position: relative;
-  padding: 16px 15px;
+  padding: calc((var(--top) - 1.7em) / 2) 15px;
   color: rgba(255, 255, 255, .65);
   font-size: .82em;
   font-weight: 500;
@@ -273,7 +277,13 @@ nav.tabs a.active::after {
 .person-card .person-role { color: var(--text-light); font-size: .82em; }
 .person-card .person-year { margin-top: 2px; color: var(--scarlet); font-size: .78em; }
 
+@media (min-width: 761px) and (max-width: 880px) {
+  nav.tabs a { padding-inline: 9px; }
+}
+
 @media (max-width: 760px) {
+  :root { --top: 90px; --gutter: 6vw; }
+  .site-title { padding-block: 10px; }
   .header-inner { align-items: flex-start; flex-direction: column; }
   nav.tabs { width: 100%; justify-content: space-between; overflow-x: auto; scrollbar-width: none; }
   nav.tabs::-webkit-scrollbar { display: none; }
@@ -288,4 +298,9 @@ nav.tabs a.active::after {
 @media (max-width: 520px) {
   .news-list li { flex-direction: column; gap: 4px; }
   .news-date { min-width: 0; }
+}
+
+@media (max-width: 380px) {
+  :root { --gutter: 4vw; }
+  nav.tabs a { font-size: .56rem; padding-inline: 2px; }
 }
