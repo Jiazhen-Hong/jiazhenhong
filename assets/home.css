@@ -90,7 +90,6 @@ section > .more { margin-top: 32px; }
 
 .hero { position: relative; padding-block: 60px 96px; }
 h1 { font-size: clamp(3rem, 6vw, 5.6rem); font-weight: 600; letter-spacing: -.022em; }
-h1 span { color: var(--accent); font-size: .7em; font-weight: 500; }
 .roles { margin-top: .9rem; font-size: clamp(1rem, 1.45vw, 1.2rem); }
 .roles strong { color: var(--accent); font-weight: 600; }
 .intro h2 {
