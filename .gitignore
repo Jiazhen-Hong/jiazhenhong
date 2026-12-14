@@ -1,0 +1,3 @@
+# Keep personal documents out of the public site.
+data/*-CV*.pdf
+data/*-Resume*.pdf

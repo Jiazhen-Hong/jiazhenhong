@@ -1,2 +1,5 @@
 title: Jiazhen Hong
 theme: null
+exclude:
+  - data/JiazhenHong-CV.pdf
+  - data/JiazhenHong-Resume.pdf
