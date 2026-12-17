@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="730" viewBox="0 0 1120 730" role="img" aria-labelledby="title desc">
+  <title id="title">From Physiological Signals to Human-Centered AI</title>
+  <desc id="desc">Jiazhen Hong’s research on physiological signals, foundation models, multimodal learning and brain-computer interfaces.</desc>
+  <g font-family="Georgia, Times New Roman, serif" font-size="200">
+    <text transform="translate(558 333) scale(0.38689 0.43332)" x="-1043.212890625" y="73.73046875" textLength="2085.84" lengthAdjust="spacingAndGlyphs" fill="#1b2b46" font-weight="bold">Human-Centered AI</text>
+    <text transform="translate(555 247) scale(0.38666 0.37012)" x="-924.4140625" y="53.90625" textLength="1847.46" lengthAdjust="spacingAndGlyphs" fill="#ab183b">Physiological Signals</text>
+    <text transform="translate(233.5 416.5) scale(0.33652 0.37647)" x="-228.125" y="69.23828125" textLength="449.90" lengthAdjust="spacingAndGlyphs" fill="#ab183b" font-weight="bold">EEG</text>
+    <text transform="translate(639 417) scale(0.36590 0.40233)" x="-863.818359375" y="74.12109375" textLength="1726.76" lengthAdjust="spacingAndGlyphs" fill="#086d69">Foundation Models</text>
+    <text transform="translate(120 391) rotate(-90) scale(0.22782 0.22618)" x="-944.04296875" y="53.90625" textLength="1887.30" lengthAdjust="spacingAndGlyphs" fill="#086d69">Multimodal Learning</text>
+    <text transform="translate(1002 374.5) rotate(-90) scale(0.27954 0.25703)" x="-776.513671875" y="53.90625" textLength="1547.75" lengthAdjust="spacingAndGlyphs" fill="#365e94">Signal Processing</text>
+    <text transform="translate(521 159) scale(0.35205 0.39429)" x="-443.115234375" y="68.701171875" textLength="889.55" lengthAdjust="spacingAndGlyphs" fill="#365e94" font-weight="bold">NeuroAI</text>
+    <text transform="translate(273 171) scale(0.18171 0.20352)" x="-421.923828125" y="53.90625" textLength="838.57" lengthAdjust="spacingAndGlyphs" fill="#086d69">Decoding</text>
+    <text transform="translate(762.5 168.5) scale(0.27400 0.30688)" x="-227.5390625" y="69.23828125" textLength="448.73" lengthAdjust="spacingAndGlyphs" fill="#ab572d" font-weight="bold">ECG</text>
+    <text transform="translate(887 172.5) scale(0.20484 0.22386)" x="-238.330078125" y="51.46484375" textLength="477.83" lengthAdjust="spacingAndGlyphs" fill="#805078">P300</text>
+    <text transform="translate(278 115) scale(0.29656 0.27765)" x="-231.640625" y="75.634765625" textLength="468.75" lengthAdjust="spacingAndGlyphs" fill="#805078">fMRI</text>
+    <text transform="translate(474 83.5) scale(0.25466 0.27704)" x="-435.64453125" y="52.294921875" textLength="868.46" lengthAdjust="spacingAndGlyphs" fill="#086d69">Cognition</text>
+    <text transform="translate(714.5 98.5) scale(0.21444 0.24017)" x="-529.248046875" y="52.294921875" textLength="1053.13" lengthAdjust="spacingAndGlyphs" fill="#ab183b">Brain Aging</text>
+    <text transform="translate(516 31.5) scale(0.14969 0.16766)" x="-536.767578125" y="74.31640625" textLength="1073.73" lengthAdjust="spacingAndGlyphs" fill="#62718b">Neural Data</text>
+    <text transform="translate(687 45.5) scale(0.16430 0.18401)" x="-415.966796875" y="72.509765625" textLength="840.72" lengthAdjust="spacingAndGlyphs" fill="#53715d">Attention</text>
+    <text transform="translate(899 105) scale(0.24160 0.27059)" x="-238.525390625" y="69.287109375" textLength="476.46" lengthAdjust="spacingAndGlyphs" fill="#1b2b46" font-weight="bold">HMI</text>
+    <text transform="translate(168 191) rotate(-90) scale(0.17333 0.19413)" x="-514.94140625" y="72.55859375" textLength="1035.94" lengthAdjust="spacingAndGlyphs" fill="#ab572d">Time Series</text>
+    <text transform="translate(180.5 74.5) scale(0.21945 0.20927)" x="-197.509765625" y="69.287109375" textLength="392.97" lengthAdjust="spacingAndGlyphs" fill="#365e94">ERP</text>
+    <text transform="translate(291 65.5) scale(0.12167 0.13627)" x="-459.86328125" y="72.998046875" textLength="927.64" lengthAdjust="spacingAndGlyphs" fill="#53715d">Wearables</text>
+    <text transform="translate(944 244) rotate(-90) scale(0.15317 0.17155)" x="-257.666015625" y="68.017578125" textLength="513.28" lengthAdjust="spacingAndGlyphs" fill="#1b2b46">LLMs</text>
+    <text transform="translate(63 317) rotate(-90) scale(0.18743 0.20992)" x="-424.560546875" y="72.998046875" textLength="838.77" lengthAdjust="spacingAndGlyphs" fill="#ab183b">Feedback</text>
+    <text transform="translate(63.5 455.5) rotate(-90) scale(0.17194 0.19258)" x="-235.888671875" y="68.603515625" textLength="483.59" lengthAdjust="spacingAndGlyphs" fill="#ab572d" font-weight="bold">APIs</text>
+    <text transform="translate(22.5 353) rotate(-90) scale(0.13498 0.15118)" x="-304.736328125" y="72.509765625" textLength="605.86" lengthAdjust="spacingAndGlyphs" fill="#365e94">Fusion</text>
+    <text transform="translate(1062 291) rotate(-90) scale(0.17535 0.19639)" x="-345.654296875" y="69.384765625" textLength="689.65" lengthAdjust="spacingAndGlyphs" fill="#086d69">Sensors</text>
+    <text transform="translate(1062 457) rotate(-90) scale(0.14695 0.16458)" x="-656.0546875" y="73.974609375" textLength="1310.35" lengthAdjust="spacingAndGlyphs" fill="#805078">Real-Time BCI</text>
+    <text transform="translate(1100 362) rotate(-90) scale(0.11206 0.10281)" x="-360.7421875" y="53.90625" textLength="716.21" lengthAdjust="spacingAndGlyphs" fill="#53715d">Spelling</text>
+    <text transform="translate(275.5 494.5) scale(0.28176 0.31557)" x="-431.0546875" y="73.73046875" textLength="861.33" lengthAdjust="spacingAndGlyphs" fill="#365e94" font-weight="bold">ChatBCI</text>
+    <text transform="translate(684 493) scale(0.24571 0.27520)" x="-1116.162109375" y="53.955078125" textLength="2227.05" lengthAdjust="spacingAndGlyphs" fill="#9c394b">Self-Supervised Learning</text>
+    <text transform="translate(510 571) scale(0.29966 0.30828)" x="-1193.9453125" y="53.955078125" textLength="2386.13" lengthAdjust="spacingAndGlyphs" fill="#1b2b46">Brain-Computer Interfaces</text>
+    <text transform="translate(229.5 632) scale(0.19503 0.21844)" x="-355.2734375" y="69.43359375" textLength="696.78" lengthAdjust="spacingAndGlyphs" fill="#805078">SAMBA</text>
+    <text transform="translate(472 638) scale(0.20285 0.22719)" x="-774.90234375" y="53.90625" textLength="1561.33" lengthAdjust="spacingAndGlyphs" fill="#086d69">Adaptive Systems</text>
+    <text transform="translate(770.5 635.5) scale(0.17761 0.19893)" x="-714.208984375" y="72.36328125" textLength="1425.59" lengthAdjust="spacingAndGlyphs" fill="#ab572d">Communication</text>
+    <text transform="translate(921.5 565) scale(0.16702 0.18706)" x="-237.451171875" y="69.23828125" textLength="468.36" lengthAdjust="spacingAndGlyphs" fill="#086d69" font-weight="bold">GPU</text>
+    <text transform="translate(977 618) scale(0.14935 0.16727)" x="-422.8515625" y="74.365234375" textLength="842.09" lengthAdjust="spacingAndGlyphs" fill="#53715d">Inference</text>
+    <text transform="translate(436 690.5) scale(0.15805 0.15928)" x="-798.681640625" y="53.955078125" textLength="1599.80" lengthAdjust="spacingAndGlyphs" fill="#365e94">Transfer Learning</text>
+    <text transform="translate(702.5 690.5) scale(0.13171 0.14752)" x="-945.263671875" y="53.90625" textLength="1890.43" lengthAdjust="spacingAndGlyphs" fill="#805078">Closed-Loop Systems</text>
+  </g>
+</svg>
